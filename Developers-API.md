@@ -104,7 +104,7 @@ The event is called when a game arena state has changed.
 #### Example:
 ```java
   @EventHandler
-  public void onGameStop(MMGameStateChangeEvent event){
+  public void onGameStateChange(MMGameStateChangeEvent event){
     ArenaState previous = event.getArena().getArenaState();
     ArenaState current = event.getArenaState();
     for(Player p : event.getArena().getPlayers()){
