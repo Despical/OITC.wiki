@@ -1,8 +1,9 @@
 ## Table of contents
 - [Limitation of liability disclaimer](#limitation-of-liability-disclaimer)
 - [What versions do support One in the Chamber?](#supported-versions-of-one-in-the-chamber)
-- [Players can't join through signs](#players-cant-joim-through-signs)
+- [Players can't join through signs](#players-cant-join-through-signs)
 - [What are scoreboard variables?](#scoreboard-variables)
+- [What are bow trails permissions?](#permissions-for-bow-trails)
 
 ### Limitation of liability disclaimer
 
@@ -12,7 +13,7 @@
 - Visibility of players in the world
 - **Might not be compatible with other minigames (game behavior may broke)**
 
-![Imgur](https://i.imgur.com/SSv1gQG.png)
+![Imgur](https://i.imgur.com/u2qND9V.png)
 
 #### Supported versions of One in the Chamber
 Supported versions are currently 1.12-1.16.1. If your plugin doesn't startup and<br>you don't have this version you're receiving this message:
@@ -41,9 +42,19 @@ To disable this go to **server.properties** and change **spawn-protection** valu
 | %king% | King's name in arena | None |
 | %players% | Size of players in arena | None |
 | %time% | Current arena timer (ex. 10 seconds<br> before start) | None |
-| %players% | Size of players in arena | None |
-| %players% | Size of players in arena | None |
-| %players% | Size of players in arena | None |
-| %players% | Size of players in arena | None |
-| %players% | Size of players in arena | None |
+| %formatted_time% | Formatted above-mentioned<br>placeholder (ex. 0m10s) | None |
+| %mapname% | Name of the map | None |
+| %kills% | Current in-game kills of player | None |
+| %deaths% | Current in-game deaths of player | None |
+| %kill_streak% | Current in-game kill streak of player | None |
+| %top_player_(RANK)% | Current in-game top player's<br>score and name | None |
 | [All PlaceholderAPI<br>placeholders](https://www.spigotmc.org/wiki/placeholderapi-placeholders/) | Every placeholder supported by PAPI | [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) |
+
+#### Permissions for bow trails
+![Imgur](https://i.imgur.com/h6aoF5J.png)<br>
+| Priority | **Particle type** | **Permission** |
+| :------: | :---------------: | :------------: |
+| 1 | Hearts | oitc.trails.heart |
+| 2 | Flames | oitc.trails.flame |
+| 3 | Critical | oitc.trails.critical |
+| 4 | Cloud | oitc.trails.cloud |
