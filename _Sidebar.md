@@ -1,7 +1,10 @@
- * [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
-  * [Installation](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
-  * [Usage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
-    * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
-    * [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
-    * [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
-  * [Roadmap](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
+# General
+  * [Home](https://github.com/Despical/OITC/wiki)
+  * [Commands and permissions](https://github.com/Despical/OITC/wiki/Commands-and-permissions)
+  * [Plugin Addons](https://github.com/Despical/OITC/wiki/Plugin-Addons)
+  * [PAPI Placeholders](https://github.com/Despical/OITC/wiki/PAPI-Placeholders)
+# Support
+    * [FAQ](https://github.com/Despical/OITC/wiki/Frequently-Asked-Questions)
+    * [Plugin files explained](https://github.com/Despical/OITC/wiki/Plugin-Files-Explanation)
+# Development space
+    * [Developer API](https://github.com/Despical/OITC/wiki/Developers-API)
