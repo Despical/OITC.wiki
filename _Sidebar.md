@@ -4,7 +4,7 @@
   * [Plugin Addons](https://github.com/Despical/OITC/wiki/Plugin-Addons)
   * [PAPI Placeholders](https://github.com/Despical/OITC/wiki/PAPI-Placeholders)
 # Support
-    * [FAQ](https://github.com/Despical/OITC/wiki/Frequently-Asked-Questions)
-    * [Plugin files explained](https://github.com/Despical/OITC/wiki/Plugin-Files-Explanation)
+  * [FAQ](https://github.com/Despical/OITC/wiki/Frequently-Asked-Questions)
+  * [Plugin files explained](https://github.com/Despical/OITC/wiki/Plugin-Files-Explanation)
 # Development space
-    * [Developer API](https://github.com/Despical/OITC/wiki/Developers-API)
+  * [Developer API](https://github.com/Despical/OITC/wiki/Developers-API)
