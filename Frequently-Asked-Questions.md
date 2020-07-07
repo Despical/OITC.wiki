@@ -39,7 +39,6 @@ To disable this go to **server.properties** and change **spawn-protection** valu
 | :------: | :---------: | :----------: |
 | %min_players% | Minimum players size | None |
 | %max_players% | Maximum players size | None |
-| %king% | King's name in arena | None |
 | %players% | Size of players in arena | None |
 | %time% | Current arena timer (ex. 10 seconds<br> before start) | None |
 | %formatted_time% | Formatted above-mentioned<br>placeholder (ex. 0m10s) | None |
