@@ -26,7 +26,6 @@
 | Command | Permissions | Description | Valid<br>executors |
 | :-----: | :---------: | :---------: | :----------------: |
 | None | oitc.updatenotify | Notifies about<br> plugin update<br> on the join | Player |
-| General commands<br>(not only oitc commands) | oitc.command.override | Allows to use<br> every command <br>while being<br> in-game | Player |
 | None | **oitc.admin.sign.create**<br>(creating signs by hand)<br>**oitc.admin.sign.break**<br>(destroying signs) | You can create or<br>break signs with<br>those permissions | Player |
 | /oitc create [ID] | oitc.admin.create | Creates new<br> arena with<br> specified name | Player |
 | /oitc edit [arena] | oitc.admin.edit | Opens setup<br>editor for the<br>existing arena | Player |
