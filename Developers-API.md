@@ -90,7 +90,7 @@ The event is called when a game has ended.
 #### Example:
 ```java
   @EventHandler
-  public void onGameStop(OITCGameEndEvent event){
+  public void onGameStop(OITCGameStopEvent event){
     for(Player p : event.getArena().getPlayers()){
       p.sendMessage("Cool game? Maybe play again?");
     }
