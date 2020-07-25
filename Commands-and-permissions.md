@@ -37,6 +37,6 @@
 Basic premissions are default permissions for games. Default permissions can be found<br> in **config.yml**
 ```
 Basic-Permissions:
-  Arena-Edit-Permission: "oitc.edit"
   Join-Permission: "oitc.join.<arena>"
+  Full-Games-Permission: "oitc.fullgames"
 ```
