@@ -90,7 +90,7 @@ The event is called when a game has ended.
 #### Example:
 ```java
   @EventHandler
-  public void onGameStop(MMGameEndEvent event){
+  public void onGameStop(OITCGameEndEvent event){
     for(Player p : event.getArena().getPlayers()){
       p.sendMessage("Cool game? Maybe play again?");
     }
@@ -104,7 +104,7 @@ The event is called when a game arena state has changed.
 #### Example:
 ```java
   @EventHandler
-  public void onGameStateChange(MMGameStateChangeEvent event){
+  public void onGameStateChange(OITCGameStateChangeEvent event){
     ArenaState previous = event.getArena().getArenaState();
     ArenaState current = event.getArenaState();
     for(Player p : event.getArena().getPlayers()){
