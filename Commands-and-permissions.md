@@ -31,7 +31,7 @@
 | /oitc edit [arena] | oitc.admin.edit | Opens setup<br>editor for the<br>existing arena | Player |
 | /oitc list | oitc.admin.list | Prints list of<br> available arenas | Player/Console |
 | /oitc reload | oitc.admin | Reloads all game<br> instances they<br> will be stopped.<br>Usage highly discouraged! | Player/Console |
-| /oitc delete [arena] | kotl.admin.delete | Deletes specified<br> arena | Player/Console |
+| /oitc delete [arena] | oitc.admin.delete | Deletes specified<br> arena | Player/Console |
  
 ### Basic Permissions
 Basic premissions are default permissions for games. Default permissions can be found<br> in **config.yml**
