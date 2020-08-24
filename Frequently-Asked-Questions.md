@@ -16,7 +16,7 @@
 ![Imgur](https://i.imgur.com/u2qND9V.png)
 
 #### Supported versions of One in the Chamber
-Supported versions are currently 1.12-1.16.1. If your plugin doesn't startup and<br>you don't have this version you're receiving this message:
+Supported versions are currently 1.12-1.16.2. If your plugin doesn't startup and<br>you don't have this version you're receiving this message:
 ```php
 _   _           _                                                    _                _
  | \ | |   ___   | |_     ___   _   _   _ __    _ __     ___    _ __  | |_    ___    __| |
