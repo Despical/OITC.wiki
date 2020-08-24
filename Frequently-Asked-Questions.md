@@ -2,6 +2,7 @@
 - [Limitation of liability disclaimer](#limitation-of-liability-disclaimer)
 - [What versions do support One in the Chamber?](#supported-versions-of-one-in-the-chamber)
 - [Players can't join through signs](#players-cant-join-through-signs)
+- [When One in the Chamber will support 1.16.2?](#when-will-one-in-the-chamber-support-1162)
 - [What are scoreboard variables?](#scoreboard-variables)
 - [What are bow trails permissions?](#permissions-for-bow-trails)
 
@@ -33,6 +34,10 @@ This is a very common problem in every minigame plugin.<br><br>
 It's **caused by spawn protection** feature in vanilla Minecraft.<br><br>
 To disable this go to **server.properties** and change **spawn-protection** value to **0**.<br><br>
 ![Imgur](https://i.imgur.com/MycGI4a.png)
+
+#### When will One in the Chamber support 1.16.2
+Now we are supporting wide range of Spigot versions from 1.8.3 to 1.16.2<br>
+Check out the new update [here](https://www.spigotmc.org/resources/king-of-the-ladder-1-8-3-1-16-2.80686/).
 
 #### Scoreboard variables
 | Variable | Description | Requirements |
