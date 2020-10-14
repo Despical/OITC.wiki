@@ -36,8 +36,8 @@ To disable this go to **server.properties** and change **spawn-protection** valu
 ![Imgur](https://i.imgur.com/MycGI4a.png)
 
 #### When will One in the Chamber support 1.16.3
-Now we are supporting wide range of Spigot versions from 1.8.3 to 1.16.3<br>
-Check out the new update [here](https://www.spigotmc.org/resources/king-of-the-ladder-1-8-3-1-16-3.80686/).
+Now we are supporting wide range of Spigot versions from 1.12 to 1.16.3<br>
+Check out the new update [here](https://www.spigotmc.org/resources/one-in-the-chamber-1-12-1-16-3.81185/).
 
 #### Scoreboard variables
 | Variable | Description | Requirements |
