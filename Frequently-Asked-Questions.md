@@ -62,3 +62,5 @@ Check out the new update [here](https://www.spigotmc.org/resources/king-of-the-l
 | 2 | Flames | oitc.trails.flame |
 | 3 | Critical | oitc.trails.critical |
 | 4 | Cloud | oitc.trails.cloud |
+| 5 | Lava | oitc.trails.lava |
+| 6 | Water | oitc.trails.water |
