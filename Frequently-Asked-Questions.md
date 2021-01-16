@@ -2,7 +2,7 @@
 - [Limitation of liability disclaimer](#limitation-of-liability-disclaimer)
 - [What versions do support One in the Chamber?](#supported-versions-of-one-in-the-chamber)
 - [Players can't join through signs](#players-cant-join-through-signs)
-- [When One in the Chamber will support 1.16.5?](#when-will-one-in-the-chamber-support-1163)
+- [When One in the Chamber will support 1.16.5?](#when-will-one-in-the-chamber-support-1165)
 - [What are scoreboard variables?](#scoreboard-variables)
 - [What are bow trails permissions?](#permissions-for-bow-trails)
 
