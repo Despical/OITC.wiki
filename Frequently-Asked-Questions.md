@@ -2,7 +2,7 @@
 - [Limitation of liability disclaimer](#limitation-of-liability-disclaimer)
 - [What versions do support One in the Chamber?](#supported-versions-of-one-in-the-chamber)
 - [Players can't join through signs](#players-cant-join-through-signs)
-- [When One in the Chamber will support 1.16.3?](#when-will-one-in-the-chamber-support-1163)
+- [When One in the Chamber will support 1.16.5?](#when-will-one-in-the-chamber-support-1163)
 - [What are scoreboard variables?](#scoreboard-variables)
 - [What are bow trails permissions?](#permissions-for-bow-trails)
 
@@ -17,7 +17,7 @@
 ![Imgur](https://i.imgur.com/u2qND9V.png)
 
 #### Supported versions of One in the Chamber
-Supported versions are currently 1.12-1.16.3. If your plugin doesn't startup and<br>you don't have this version you're receiving this message:
+Supported versions are currently 1.12-1.16.5. If your plugin doesn't startup and<br>you don't have this version you're receiving this message:
 ```php
 _   _           _                                                    _                _
  | \ | |   ___   | |_     ___   _   _   _ __    _ __     ___    _ __  | |_    ___    __| |
@@ -35,9 +35,9 @@ It's **caused by spawn protection** feature in vanilla Minecraft.<br><br>
 To disable this go to **server.properties** and change **spawn-protection** value to **0**.<br><br>
 ![Imgur](https://i.imgur.com/MycGI4a.png)
 
-#### When will One in the Chamber support 1.16.3
-Now we are supporting wide range of Spigot versions from 1.12 to 1.16.3<br>
-Check out the new update [here](https://www.spigotmc.org/resources/one-in-the-chamber-1-12-1-16-3.81185/).
+#### When will One in the Chamber support 1.16.5
+Now we are supporting wide range of Spigot versions from 1.12 to 1.16.5<br>
+Check out the new update [here](https://www.spigotmc.org/resources/one-in-the-chamber-1-12-1-16-5.81185/).
 
 #### Scoreboard variables
 | Variable | Description | Requirements |
