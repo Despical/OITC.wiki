@@ -23,7 +23,7 @@ Maven repository usually contains latest releases, if not, please check in few d
         <dependency>
             <groupId>com.github.Despical</groupId>
             <artifactId>OITC</artifactId>
-            <version>1.0.0</version>
+            <version>2.2.9</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
