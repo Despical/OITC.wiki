@@ -30,10 +30,11 @@
 | None | oitc.updatenotify | Notifies about<br> plugin update<br> on the join | Player |
 | None | **oitc.admin.sign.create**<br>(creating signs by hand)<br>**oitc.admin.sign.break**<br>(destroying signs) | You can create or<br>break signs with<br>those permissions | Player |
 | /oitc create [ID] | oitc.admin.create | Creates new<br> arena with<br> specified name | Player |
+| /oitc delete [arena] | oitc.admin.delete | Deletes specified<br> arena | Player|
 | /oitc edit [arena] | oitc.admin.edit | Opens setup<br>editor for the<br>existing arena | Player |
-| /oitc list | oitc.admin.list | Prints list of<br> available arenas | Player/Console |
-| /oitc reload | oitc.admin | Reloads all game<br> instances they<br> will be stopped.<br>Usage highly discouraged! | Player/Console |
-| /oitc delete [arena] | oitc.admin.delete | Deletes specified<br> arena | Player/Console |
+| /oitc list | oitc.admin.list | Prints list of<br> available arenas | Player |
+| /oitc forcestart | oitc.admin.forcestart | Forces arena that player is<br>in to start| Player |
+| /oitc stop| oitc.admin.forcestart | Stops the arena player is in | Player |
  
 ### Basic Permissions
 Basic premissions are default permissions for games. Default permissions can be found<br> in **config.yml**
