@@ -3,7 +3,6 @@
 - [What versions do support One in the Chamber?](#supported-versions-of-one-in-the-chamber)
 - [Players can't join through signs](#players-cant-join-through-signs)
 - [What are scoreboard variables?](#scoreboard-variables)
-- [What are bow trails permissions?](#permissions-for-bow-trails)
 
 ### Limitation of Liability Disclaimer
 
