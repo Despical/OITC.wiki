@@ -22,7 +22,9 @@
 
 #### 🔴 Admin commands
 
-![Imgur](https://i.imgur.com/zyXmUXp.png)
+> [!TIP]
+> You can use **oitc.admin*** permission to give all admin permissions.
+
 | Command | Permissions | Description | Valid<br>executors |
 | :-----: | :---------: | :---------: | :----------------: |
 | None | oitc.updatenotify | Notifies about<br> plugin update<br> on the join | Player |
@@ -35,8 +37,12 @@
  
 ### Basic Permissions
 Basic premissions are default permissions for games. Default permissions can be found<br> in **config.yml**
-```
+```yaml
 Basic-Permissions:
-  Join-Permission: "oitc.join.<arena>"
+  # Set this option to true if you don't use any permission managing plugin.
+  Suppress-Permissions: false
   Full-Games-Permission: "oitc.fullgames"
+  # <arena> represents arena name (NOT MAP NAME!), for example: 'oitc.join.OITC02'
+  # use 'oitc.join.*' to enable access to all arenas
+  Join-Permission: "oitc.join.<arena>"
 ```
