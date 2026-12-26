@@ -1,3 +1,5 @@
+> **OITC 2.x archive.** For 3.0, see the [FAQ](https://docs.despical.dev/one-in-the-chamber/misc/faq/). [Upgrading a server?](https://docs.despical.dev/one-in-the-chamber/upgrade/)
+
 ## Table of contents
 - [Limitation of liability disclaimer](#limitation-of-liability-disclaimer)
 - [What versions do support One in the Chamber?](#supported-versions-of-one-in-the-chamber)

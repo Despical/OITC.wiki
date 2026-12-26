@@ -1,3 +1,5 @@
+> **OITC 2.x archive.** For 3.0, see the [PlaceholderAPI reference](https://docs.despical.dev/one-in-the-chamber/placeholders/general/). [Upgrading a server?](https://docs.despical.dev/one-in-the-chamber/upgrade/)
+
 # List of PlaceholderAPI's placeholders
 
 | Placeholder | Description |

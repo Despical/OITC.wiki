@@ -1,3 +1,5 @@
+> **OITC 2.x archive.** For 3.0, see the [developer guide](https://docs.despical.dev/one-in-the-chamber/api/oitc-api/). [Upgrading a server?](https://docs.despical.dev/one-in-the-chamber/upgrade/)
+
 ## Table of contents
 - [Maven Repository](#maven-repository)
 - [API Events](#events)

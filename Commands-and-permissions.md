@@ -1,3 +1,5 @@
+> **OITC 2.x archive.** For 3.0, see the [player commands](https://docs.despical.dev/one-in-the-chamber/commands/player/), [arena commands](https://docs.despical.dev/one-in-the-chamber/commands/arena/) and [admin permissions](https://docs.despical.dev/one-in-the-chamber/commands/admin/). [Upgrading a server?](https://docs.despical.dev/one-in-the-chamber/upgrade/)
+
 ## Table of contents
 
 - [Player Commands](#-player-commands)
